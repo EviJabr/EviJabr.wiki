@@ -1,4 +1,5 @@
-#This is the Page Title
+Document Title
+==============
 
 Welcome to the EviJabr wiki!
 
