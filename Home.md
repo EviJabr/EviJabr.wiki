@@ -1,3 +1,3 @@
 Welcome to the EviJabr wiki!
 
-[User Guide](/wiki/User_guide)
+[User Guide](/EviJabr/EviJabr/wiki/User-Guide)
